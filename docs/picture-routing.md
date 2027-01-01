@@ -33,9 +33,9 @@ Ask these questions in order for each beat. The first "yes" decides.
 
 ## Rhythm and mix
 
-- About one picture per 4 to 8 seconds for videos of 60 to 180 seconds; one per 6 to 12 seconds for longer ones. Hold any card at least 2 to 3 seconds.
+- Default to a visibly new shot every 3 to 5 seconds for short and long films, unless the user requests otherwise. A generated clip's duration does not prescribe its edited duration. Avoid counting repeated frames or a trivial zoom reset as new coverage; simplify dense cards or plan reading-time exceptions.
 - Avoid the same route three times in a row when the story allows. Break a run of portraits with a card or a mood picture.
-- Target mix (guidance, not law): 40 to 60 % `wikipedia`, 15 to 30 % `card`, 20 to 40 % `videosly`. Number-heavy stories run more cards; stories with few free images run more mood pictures, never fake evidence.
+- Choose the material mix by the story: actual people, moving contextual archive, maps, labelled reconstructions and brief text inserts where relevant. Do not default to archive-only, portrait-only or card-heavy edits, or fill numerical quotas with weak material. The [filmmaking workflow](../skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) explains the separate mixed-edit shot list; existing script route values remain unchanged.
 - Open on something strong: a real cartoon, photo or a title card. Close on a name card, an end title or a real image of the result.
 
 ## 15 worked examples

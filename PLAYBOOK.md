@@ -1,5 +1,7 @@
 # Make a Wikipedia documentary video in a cloned voice
 
+Before production, read the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) and the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) in full. The latter governs scene coverage, continuity, mixed material, 3–5-second cuts and final review. Preserve approved script, recordings and format during visual revisions, and carry existing approvals forward. The still-image workflow below remains available; a mixed moving-footage export requires verified compositor support and the separate shot-list manifest described in the guide.
+
 The finished deliverable is one editable Videosly project and its MP4. Evidence pictures (real people, places, documents, maps and anything with words) come from Wikimedia Commons or from text cards rendered on the user's computer, and are uploaded to the Videosly media library as `lib:<id>`. Abstract pictures (mood, metaphor, atmosphere) are drawn by Videosly's image model from a caption. The narrator is a CloneVoice clone or a Videosly system voice.
 
 **Verification status.** This repo has not been run end to end. The CloneVoice form, the numeric voice ID, generation with uploaded `lib:` clips, polling, automatic MP4 rendering and the stall guard were confirmed in sibling runs on 2026-12-04 ([what was confirmed](docs/tested-run.md)). Uploading still images, pictures drawn by Videosly from captions, mixing `lib:` and drawn pictures in one call, `replace_picture` edits and the scripts in this repo are **(to confirm in a run)**. Read the live tool schema before every Videosly write; arguments here are examples.
@@ -45,21 +47,21 @@ Strong topics have a date, a place you can show, named people with free photos o
 
 Ask once. Default 60 seconds, 16:9. Offer:
 
-| Length | Planning words (140/min) | Pictures (approx.) |
+| Length | Planning words (140/min) | Edited shots at 3–5 seconds (approx.) |
 |---|---|---|
-| 30 s | ~70 | 5–8 |
-| 60 s (default) | ~140 | 8–15 |
-| 3 min | ~420 | 23–45 |
-| 5 min | ~700 | 25–50 |
-| 10 min | ~1,400 | 50–100 |
+| 30 s | ~70 | 6–10 |
+| 60 s (default) | ~140 | 12–20 |
+| 3 min | ~420 | 36–60 |
+| 5 min | ~700 | 60–100 |
+| 10 min | ~1,400 | 120–200 |
 
-Short videos (60–180 s) get one picture every 4–8 seconds; longer ones one every 6–12 seconds. Offer 9:16 for Shorts, Reels and TikTok. Check the choice against `limits.video.max_duration_sec` and the picture allowance from `videosly_get_usage`. If the account cannot deliver it, say so before writing anything.
+Default to a visibly new shot every 3–5 seconds for short and long films unless the user requests another rhythm. Trim useful action from longer generated clips; do not keep the full generation merely because it exists. Offer 9:16 for Shorts, Reels and TikTok. Check the choice against `limits.video.max_duration_sec` and the picture allowance from `videosly_get_usage`; edited-shot counts are not promises of supported service picture counts. If the account cannot deliver the proposed workflow, say so before building it.
 
 ## 3. Stage 3: research, script and picture plan
 
 ### Research
 
-Run several searches (timeline, causes, key people, numbers, aftermath, disputes). Read the Wikipedia article and its cited sources as the minimum. Check every date, name and number that will be spoken or shown on a card against at least one reliable source. Note where sources disagree and say both. Recent-news topics stick to reported facts. No defamation of living people. Violence stays non-graphic.
+Run several searches (timeline, causes, key people, numbers, aftermath, disputes). Read the Wikipedia article and its cited sources as the minimum. Verify dates, names and outcomes against at least two reliable sources; source every spoken or displayed number and authentic quotation. Note where sources disagree and say both. Recent-news topics stick to reported facts. No defamation of living people. Violence stays non-graphic.
 
 ### Script
 
@@ -77,7 +79,7 @@ Split the narration into beats. Give each beat one to three pictures, and give e
 - **`card`**: any picture whose job is to show words (date, name tag, quote, statistic, headline, list, timeline, letter text, chapter title, end title, source credits). Rendered locally so the spelling is exact. Never ask an image model to draw words.
 - **`videosly`**: mood, atmosphere, metaphor, generic people from behind or in silhouette, objects, landscapes, reconstructions of unphotographed moments with no identifiable real face.
 
-Never use the image model to fake a real identifiable person or a real event photograph. If Commons has no free image of a real person, use a `card` name tag with their dates. Avoid the same route three times in a row when you can. Aim for roughly 40–60 % `wikipedia`, 15–30 % `card`, 20–40 % `videosly`. Every picture gets a `cue`: the word in its narration where it should appear.
+Never use the image model to fake a real identifiable person or a real event photograph. If Commons has no free image of a real person, use a `card` name tag with their dates. Avoid repetitive coverage. Choose photographs, archive, maps, labelled reconstructions and short text inserts by scene purpose and available cleared material, not percentage quotas. Keep the three legacy still-picture routes unchanged; mixed moving assets use the separate production manifest. Every still picture gets a `cue`: the word in its narration where it should appear.
 
 Captions for `videosly` pictures describe one visible scene, the era, the light and the look, and end with "no text". They never ask for letters, words, signs, logos or a named person. Details: [picture plan](skills/clonevoice-videosly-wikipedia-documentary-videos/references/picture-plan.md) · [routing rules and examples](docs/picture-routing.md).
 

@@ -6,10 +6,12 @@ Purpose: turn the approved script into one picture per beat, give each picture e
 
 ## How many pictures
 
-- Short videos (60 to 180 s): about one picture every 4 to 8 seconds. A 60-second video has 8 to 15 pictures.
-- Long videos (3 min and up): about one picture every 6 to 12 seconds.
-- Early beats can hold longer (5 to 8 s); speed up toward the climax.
+- Default to a visibly new shot every 3 to 5 seconds for both short and long films, unless the user requests another rhythm. A 60-second film needs roughly 12 to 20 shots; a 12-minute film roughly 144 to 240.
+- Cut on story information, action or reaction within the agreed cadence. Longer generated clips can be trimmed; their full duration is not the edit duration.
+- Consecutive copies of an identical frame or a trivial zoom reset are not new coverage. Explain necessary reading-time exceptions in the plan.
 - Check the Videosly picture allowance in `videosly_get_usage` before you commit to a count. Whether uploaded `lib:` pictures count against it is **(to confirm in a run)**; drawn pictures do.
+
+Apply the [filmmaking workflow](filmmaking-workflow.md). The three routes below describe the existing still-image scripts. Moving archive, original geographic diagrams and reconstruction video require a separate production shot list and a verified compatible compositor; do not add unsupported route values to `plan.json`.
 
 ## The three routes
 
@@ -27,7 +29,7 @@ Decision order for each beat:
 2. Is it a real person, place, document or event? Then `wikipedia`. If Commons has no free image of a real person, use a `card` name tag with their dates instead. Never draw a real person with the image model.
 3. Otherwise it is mood or metaphor: `videosly`.
 
-Mix guidance (not a law): about 40 to 60 % `wikipedia`, 15 to 30 % `card`, 20 to 40 % `videosly`. Avoid the same route three times in a row when the story allows. More examples: [picture routing](../../../docs/picture-routing.md).
+Choose the mix by scene purpose and cleared material. Combine actual photographs, contextual archive, maps, labelled reconstructions and concise text when relevant; do not default to one material type or meet arbitrary percentages. Avoid repetitive coverage even when route values differ. More examples: [picture routing](../../../docs/picture-routing.md).
 
 ## Cue words
 

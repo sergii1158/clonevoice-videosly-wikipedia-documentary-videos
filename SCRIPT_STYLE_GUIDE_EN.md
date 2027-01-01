@@ -1,5 +1,7 @@
 # Style Guide: Scripts About Real Events
 
+For the visual production that follows an approved script, also read and apply the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md). Keep this script's factual-writing rules in force; shot planning or generation must not silently rewrite approved narration.
+
 This guide is for documentary-drama video scripts: air battles, war stories, rescues, disasters. It works for human writers and AI assistants alike.
 
 ## 1. Core Principle

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Illustrative mixed-edit production manifest; not a Videosly API payload or legacy plan_check.py input",
+  "targetSeconds": 16,
+  "aspectRatio": "16:9",
+  "approvedNarrationFile": "narration-approved.md",
+  "approvedAudioFile": "narration-approved.wav",
+  "preserveApprovedAudio": true,
+  "cadenceSeconds": { "min": 3, "max": 5 },
+  "shots": [
+    {
+      "id": "SC01_SH01", "narrationRef": "segment-01", "start": 0, "duration": 4,
+      "assetKind": "archive_video", "purpose": "Establish the period and setting",
+      "file": "assets/cleared-archive.mp4", "sourceIn": 12,
+      "sourceRecord": "sources.json#archive-01", "label": "ILLUSTRATIVE ARCHIVE",
+      "referenceIds": [], "continuity": { "direction": "left to right" }, "reviewStatus": "pending"
+    },
+    {
+      "id": "SC01_SH02", "narrationRef": "segment-01", "start": 4, "duration": 4,
+      "assetKind": "historical_photo", "purpose": "Identify the actual participant",
+      "file": "assets/cleared-portrait.jpg", "sourceIn": null,
+      "sourceRecord": "sources.json#portrait-01", "label": "HISTORICAL PHOTOGRAPH",
+      "referenceIds": [], "continuity": { "period": "state the photograph's actual date" }, "reviewStatus": "pending"
+    },
+    {
+      "id": "SC01_SH03", "narrationRef": "segment-02", "start": 8, "duration": 4,
+      "assetKind": "original_map", "purpose": "Explain the geographic obstacle",
+      "file": "assets/route-diagram.png", "sourceIn": null,
+      "sourceRecord": "sources.json#map-01", "label": "SCHEMATIC — NOT A RECORDED TRACK",
+      "referenceIds": [], "continuity": { "geography": "match sourced locations" }, "reviewStatus": "pending"
+    },
+    {
+      "id": "SC01_SH04", "narrationRef": "segment-02", "start": 12, "duration": 4,
+      "assetKind": "ai_reconstruction", "purpose": "Show one unphotographed action without pretending it is evidence",
+      "file": "assets/illustrated-action.png", "sourceIn": null,
+      "sourceRecord": "sources.json#reconstruction-01", "label": "AI-ILLUSTRATED RECONSTRUCTION",
+      "referenceIds": ["approved-equipment-reference"],
+      "continuity": { "identity": "non-identifiable figure", "equipment": "match verified variant" },
+      "reviewStatus": "pending"
+    }
+  ]
+}

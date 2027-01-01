@@ -2,6 +2,8 @@
 
 Purpose: run the stage gates, offer topics, research the story, check the facts and write a narration script that fits the word budget.
 
+Read the repository's `SCRIPT_STYLE_GUIDE_EN.md` before writing factual narration and the bundled [filmmaking workflow](filmmaking-workflow.md) before shot planning. Keep the approved narration, coverage breakdown and generation instructions separate. State what changes in each scene and how the planned shots communicate it. Carry existing user approvals forward; a visual revision does not reopen an approved script or voice choice.
+
 ## Stage gates
 
 Do one stage per reply. Show the result, end with one line `Next: <what happens next> (reply "next" or tell me changes)`, then stop and wait. If the user asks for changes, redo the same stage. If the user already supplied a later input (a topic, a length, a finished script, a voice), skip the stages it covers and say so.
@@ -46,7 +48,7 @@ Write the story notes:
 - disputed or uncertain points: where sources differ, say both, and keep the disputed detail out of the narration or attribute it ("officials said", "reports claimed");
 - sources as a list of links.
 
-Fact check: every date, name, number and quote that will be spoken or put on a card must match at least one reliable source (the Wikipedia article plus its citations is the minimum). Quotes must be verbatim with a named source; if you cannot find the exact words, paraphrase in narration and do not make a quote card. If web search is unavailable, say so plainly, write from knowledge, and mark every fact "verify" before any build.
+Fact check: verify dates, names and outcomes against at least two reliable sources, and source every spoken or displayed number and quotation. Quotes must be verbatim with a named source; if you cannot find the exact words, paraphrase in narration and do not make a quote card. If web search is unavailable, say so plainly and mark unverified claims; do not present them as checked facts or proceed to factual production until verification is possible.
 
 ## Stage 3: the script
 

@@ -16,6 +16,8 @@ Works with Claude, ChatGPT, Gemini, Grok or any LLM client that has browser auto
 
 Defaults: about 60 seconds, 16:9, English, captions on, no music.
 
+**Required production guides:** the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) governs factual narration; the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) governs scene purpose, shot coverage, visual references, continuity and final review. The production guide adapts four AI Films World readings to this documentary workflow. It defaults to 3–5-second cuts and story-driven mixed material, preserves approved script/audio/format, and distinguishes still illustrations from moving footage. It is required by the skill and by the Claude, Codex and Copilot instructions. A mixed moving-footage film needs a verified compositor; the existing still-picture scripts and their three route values are unchanged.
+
 ### The voice question
 
 The agent asks once, with three choices:
@@ -44,7 +46,7 @@ You handle passwords, sign-in, API keys, connector authorisation, terms boxes an
 | Words: a date, name tag, quote, number, headline, list, timeline, letter, chapter or end title, credits | `card` | `make_cards.py`, uploaded as `lib:<id>` | "JUNE 1858 · London, England" |
 | Mood, atmosphere, a metaphor, silhouettes, objects, landscapes, an unphotographed moment with no identifiable real face | `videosly` | Videosly's image model, from a caption | Yellow haze over a Victorian river at dawn |
 
-A real person with no free image gets a name card, never a drawn face. Aim for one picture every 4–8 seconds in short videos and a mix of roughly 40–60 % `wikipedia`, 15–30 % `card` and 20–40 % `videosly`. Full rules: [picture routing](docs/picture-routing.md).
+A real person with no free image gets a name card, never a drawn face. Default to a visibly new shot every 3–5 seconds for short and long films, unless the user requests otherwise. Choose the visual mix by scene purpose and cleared material rather than route percentages. Full rules: [picture routing](docs/picture-routing.md) and [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md).
 
 ## Files
 
@@ -62,6 +64,8 @@ A real person with no free image gets a name card, never a drawn face. Aim for o
 | [CHANGELOG.md](CHANGELOG.md) | Version history and untested parts |
 | [.gitignore](.gitignore) | Keeps `output/`, audio files and secrets out of git |
 | [requirements.txt](requirements.txt) | Script dependencies: `requests`, `Pillow` |
+| [Filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) | Required production guide; four source readings; scene coverage, continuity, mixed material, editing and quality review |
+| [Mixed shot-list example](examples/film-shot-list.example.json) | Separate production manifest for mixed footage; not a new legacy plan schema or Videosly API payload |
 | [docs/tested-run.md](docs/tested-run.md) | What earlier runs of the sibling repos confirmed, and what this repo has not run yet |
 | [docs/picture-routing.md](docs/picture-routing.md) | Decision rules and examples: Wikipedia vs text card vs Videosly-drawn |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | Problem → fix table |

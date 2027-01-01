@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — filmmaking workflow (2027-01-01)
+
+- Added a bundled production guide informed by four AI Films World readings: scene purpose, coverage, reference preparation, continuity, bounded generation and review of the assembled film.
+- Required the guide in the skill, AGENTS.md, CLAUDE.md and Copilot instructions; connected the playbook, system prompt and paste-in prompt.
+- Replaced slow long-form picture holds with a default 3–5-second edit cadence and story-driven mixed documentary coverage. Approved narration, voice recordings and aspect ratio remain fixed during visual revisions.
+- Added an illustrative mixed-edit shot-list manifest without changing the three supported still-image routes or claiming that the existing scripts render moving footage.
+- Clarified archive/reconstruction provenance, schematic maps and AI disclosure. No service integrations or generation settings were tested by this documentation change.
+
 ## 0.1.0 (2026-12-11, first draft)
 
 - First draft of the topic-to-documentary workflow: stage gates (topic, length and ratio, script and picture plan, voice, build, delivery), research and fact-check rules, and a word budget of 140 words a minute for planning and about 130 for cloned voices.
