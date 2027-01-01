@@ -1,6 +1,6 @@
 # Make a Wikipedia documentary video in a cloned voice
 
-Before production, read the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) and the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) in full. The latter governs scene coverage, continuity, mixed material, 3–5-second cuts and final review. Preserve approved script, recordings and format during visual revisions, and carry existing approvals forward. The still-image workflow below remains available; a mixed moving-footage export requires verified compositor support and the separate shot-list manifest described in the guide.
+Before production, read the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) and the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) in full. The latter governs scene coverage, continuity, mixed material, scene-driven cuts and final review. Preserve approved script, recordings and format during visual revisions, and carry existing approvals forward. The still-image workflow below remains available; a mixed moving-footage export requires verified compositor support and the separate shot-list manifest described in the guide.
 
 The finished deliverable is one editable Videosly project and its MP4. Evidence pictures (real people, places, documents, maps and anything with words) come from Wikimedia Commons or from text cards rendered on the user's computer, and are uploaded to the Videosly media library as `lib:<id>`. Abstract pictures (mood, metaphor, atmosphere) are drawn by Videosly's image model from a caption. The narrator is a CloneVoice clone or a Videosly system voice.
 
@@ -47,7 +47,7 @@ Strong topics have a date, a place you can show, named people with free photos o
 
 Ask once. Default 60 seconds, 16:9. Offer:
 
-| Length | Planning words (140/min) | Edited shots at 3–5 seconds (approx.) |
+| Length | Planning words (140/min) | Example counts only, if cutting at 3–5 seconds |
 |---|---|---|
 | 30 s | ~70 | 6–10 |
 | 60 s (default) | ~140 | 12–20 |
@@ -55,7 +55,7 @@ Ask once. Default 60 seconds, 16:9. Offer:
 | 5 min | ~700 | 60–100 |
 | 10 min | ~1,400 | 120–200 |
 
-Default to a visibly new shot every 3–5 seconds for short and long films unless the user requests another rhythm. Trim useful action from longer generated clips; do not keep the full generation merely because it exists. Offer 9:16 for Shorts, Reels and TikTok. Check the choice against `limits.video.max_duration_sec` and the picture allowance from `videosly_get_usage`; edited-shot counts are not promises of supported service picture counts. If the account cannot deliver the proposed workflow, say so before building it.
+Choose each shot's duration for its action, reaction, dialogue and narrative purpose. In this user's VideoExpress workflow, generated clips can run up to 10 seconds; do not impose a mandatory 3–5-second cut. Trim useful action from longer generated clips; do not keep the full generation merely because it exists. Offer 9:16 for Shorts, Reels and TikTok. Check the choice against `limits.video.max_duration_sec` and the picture allowance from `videosly_get_usage`; edited-shot counts are not promises of supported service picture counts. If the account cannot deliver the proposed workflow, say so before building it.
 
 ## 3. Stage 3: research, script and picture plan
 

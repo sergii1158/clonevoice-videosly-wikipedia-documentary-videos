@@ -33,7 +33,7 @@ Ask these questions in order for each beat. The first "yes" decides.
 
 ## Rhythm and mix
 
-- Default to a visibly new shot every 3 to 5 seconds for short and long films, unless the user requests otherwise. A generated clip's duration does not prescribe its edited duration. Avoid counting repeated frames or a trivial zoom reset as new coverage; simplify dense cards or plan reading-time exceptions.
+- Choose shot length for the scene's action, emotion and information. VideoExpress clips in this user's workflow can run up to 10 seconds; 3–5 seconds is optional for dynamic passages. A generated clip's duration does not prescribe its edited duration. Avoid counting repeated frames or a trivial zoom reset as new coverage; simplify dense cards or plan reading-time exceptions.
 - Avoid the same route three times in a row when the story allows. Break a run of portraits with a card or a mood picture.
 - Choose the material mix by the story: actual people, moving contextual archive, maps, labelled reconstructions and brief text inserts where relevant. Do not default to archive-only, portrait-only or card-heavy edits, or fill numerical quotas with weak material. The [filmmaking workflow](../skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) explains the separate mixed-edit shot list; existing script route values remain unchanged.
 - Open on something strong: a real cartoon, photo or a title card. Close on a name card, an end title or a real image of the result.

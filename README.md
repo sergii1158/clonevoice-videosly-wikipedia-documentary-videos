@@ -16,7 +16,7 @@ Works with Claude, ChatGPT, Gemini, Grok or any LLM client that has browser auto
 
 Defaults: about 60 seconds, 16:9, English, captions on, no music.
 
-**Required production guides:** the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) governs factual narration; the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) governs scene purpose, shot coverage, visual references, continuity and final review. The production guide adapts four AI Films World readings to this documentary workflow. It defaults to 3–5-second cuts and story-driven mixed material, preserves approved script/audio/format, and distinguishes still illustrations from moving footage. It is required by the skill and by the Claude, Codex and Copilot instructions. A mixed moving-footage film needs a verified compositor; the existing still-picture scripts and their three route values are unchanged.
+**Required production guides:** the [script style guide](SCRIPT_STYLE_GUIDE_EN.md) governs factual narration; the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) governs scene purpose, shot coverage, visual references, continuity and final review. The production guide adapts four AI Films World readings to this documentary workflow. It uses scene-driven shot lengths and story-driven mixed material, preserves approved script/audio/format, and distinguishes still illustrations from moving footage. It is required by the skill and by the Claude, Codex and Copilot instructions. A mixed moving-footage film needs a verified compositor; the existing still-picture scripts and their three route values are unchanged.
 
 ### The voice question
 
@@ -46,7 +46,7 @@ You handle passwords, sign-in, API keys, connector authorisation, terms boxes an
 | Words: a date, name tag, quote, number, headline, list, timeline, letter, chapter or end title, credits | `card` | `make_cards.py`, uploaded as `lib:<id>` | "JUNE 1858 · London, England" |
 | Mood, atmosphere, a metaphor, silhouettes, objects, landscapes, an unphotographed moment with no identifiable real face | `videosly` | Videosly's image model, from a caption | Yellow haze over a Victorian river at dawn |
 
-A real person with no free image gets a name card, never a drawn face. Default to a visibly new shot every 3–5 seconds for short and long films, unless the user requests otherwise. Choose the visual mix by scene purpose and cleared material rather than route percentages. Full rules: [picture routing](docs/picture-routing.md) and [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md).
+A real person with no free image gets a name card, never a drawn face. Choose shot length by scene purpose. VideoExpress clips in this user's workflow can run up to 10 seconds; 3–5 seconds is an optional rhythm for dynamic passages, not a mandatory cut interval. Choose the visual mix by scene purpose and cleared material rather than route percentages. Full rules: [picture routing](docs/picture-routing.md) and [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md).
 
 ## Files
 

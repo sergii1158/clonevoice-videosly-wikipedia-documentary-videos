@@ -2,7 +2,7 @@
 
 Read this guide before planning, generating or editing a film. Use it alongside the repository's `SCRIPT_STYLE_GUIDE_EN.md`, which remains the authority for factual narration. User instructions and approvals govern the project. An approved script, voice, recording, aspect ratio and visual style remain in force during revisions.
 
-This is an original production guide adapted to this repository, informed by the four readings listed below. It does not reproduce their tutorials or prescribe their products. The 3–5-second edit cadence and mixed documentary treatment reflect this project's user requirements, not a rule attributed to those articles.
+This is an original production guide adapted to this repository, informed by the four readings listed below. It does not reproduce their tutorials or prescribe their products. Scene-driven timing, VideoExpress clips up to 10 seconds and the mixed documentary treatment reflect the user's latest production directions, not universal rules attributed to those articles.
 
 ## 1. Keep story and production instructions separate
 
@@ -36,11 +36,11 @@ Archive of another aircraft or crew is illustrative, not the recorded encounter.
 
 ## 3. Plan the edit against the approved audio
 
-Default to a visibly new shot every **3–5 seconds**, including long documentaries, unless the user requests another rhythm. A 12-minute film therefore needs roughly 144–240 edited shots. Use actual narration duration when available, not the nominal requested runtime alone.
+Choose shot duration for the visible action, emotional beat, dialogue and information the viewer needs. In this user's **VideoExpress workflow, generated clips can run up to 10 seconds**. Use 3–5 seconds when dynamic coverage benefits from it; allow longer shots up to the available clip limit when the scene needs them. There is no mandatory 3–5-second cut interval or fixed shot count. Use actual narration duration when available.
 
 Generation duration and final shot duration are different. Retain only the useful portion of a longer clip. Leave editing handles where practical. Do not stretch, freeze or loop weak footage merely to fill a beat. Consecutive copies of the same frame, a changed subtitle or a trivial zoom reset do not count as new coverage.
 
-Cut on meaning, reaction or action within the agreed cadence. A sourced quotation or diagram may require more reading time: simplify it or use successive explanatory views; identify any necessary exception in the plan. Check duration limits and allowances before promising a shot count.
+Cut when meaning, action or a reaction calls for it; do not interrupt a necessary gesture merely to meet a timer. A sourced quotation or diagram may require more reading time: simplify it or use successive explanatory views; identify any necessary exception in the plan. Check duration limits and allowances before promising a shot count.
 
 ## 4. Establish a reference and continuity record
 
@@ -96,4 +96,4 @@ Read on 2027-01-01. These are educational articles, not verified claims that thi
 3. [AI Filmmaking Workflow: From Screenplay to Finished Film](https://aifilmsworld.com/blog/ai-filmmaking-workflow-from-screenplay-to-finished-film/) — informed purposeful coverage, visual/spatial/temporal continuity, sound separation and review at shot, scene and film levels.
 4. [How to Make a Movie with AI](https://aifilmsworld.com/blog/how-to-make-a-movie-with-ai/) — informed reusable production references, early testing of difficult sequences, selective editing and final export review.
 
-Fictional characters, sample dialogue and promotional examples in the articles are not historical sources, templates to copy or tested outcomes for this project. Documentary evidence, rights, approved audio, the mixed visual treatment and the 3–5-second cadence remain project-specific requirements.
+Fictional characters, sample dialogue and promotional examples in the articles are not historical sources, templates to copy or tested outcomes for this project. Documentary evidence, rights, approved audio, the mixed visual treatment and scene-driven timing remain project-specific requirements.

@@ -6,7 +6,7 @@ Purpose: turn the approved script into one picture per beat, give each picture e
 
 ## How many pictures
 
-- Default to a visibly new shot every 3 to 5 seconds for both short and long films, unless the user requests another rhythm. A 60-second film needs roughly 12 to 20 shots; a 12-minute film roughly 144 to 240.
+- Use scene-driven shot lengths. VideoExpress clips in this user's workflow can run up to 10 seconds. Use shorter cuts for dynamic action and longer shots when an action, reaction or explanation needs time. Do not derive a fixed shot count from a mandatory 3–5-second interval.
 - Cut on story information, action or reaction within the agreed cadence. Longer generated clips can be trimmed; their full duration is not the edit duration.
 - Consecutive copies of an identical frame or a trivial zoom reset are not new coverage. Explain necessary reading-time exceptions in the plan.
 - Check the Videosly picture allowance in `videosly_get_usage` before you commit to a count. Whether uploaded `lib:` pictures count against it is **(to confirm in a run)**; drawn pictures do.

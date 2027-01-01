@@ -6,7 +6,7 @@
   "approvedNarrationFile": "narration-approved.md",
   "approvedAudioFile": "narration-approved.wav",
   "preserveApprovedAudio": true,
-  "cadenceSeconds": { "min": 3, "max": 5 },
+  "timingPolicy": { "mode": "scene-driven", "videoExpressMaxClipSeconds": 10, "dynamicPassageGuidanceSeconds": [3, 5], "enforceFixedCadence": false },
   "shots": [
     {
       "id": "SC01_SH01", "narrationRef": "segment-01", "start": 0, "duration": 4,

@@ -2,6 +2,8 @@
 
 ## Unreleased — filmmaking workflow (2027-01-01)
 
+- Timing clarification: VideoExpress clips in this user's workflow can run up to 10 seconds. Choose duration by scene needs; 3–5-second cuts are optional for dynamic passages, not a fixed film-wide rule. Earlier cadence notes below describe the initial revision.
+
 - Added a bundled production guide informed by four AI Films World readings: scene purpose, coverage, reference preparation, continuity, bounded generation and review of the assembled film.
 - Required the guide in the skill, AGENTS.md, CLAUDE.md and Copilot instructions; connected the playbook, system prompt and paste-in prompt.
 - Replaced slow long-form picture holds with a default 3–5-second edit cadence and story-driven mixed documentary coverage. Approved narration, voice recordings and aspect ratio remain fixed during visual revisions.

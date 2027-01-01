@@ -16,7 +16,7 @@ The sibling repos' runs (2026-12-04) had a browser and the Videosly MCP in one c
 
 ## For Claude: how to run it
 
-Before planning, generating or editing a film, read and apply the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) in full. Use purposeful scene coverage, mixed documentary material, a default 3–5-second shot cadence, continuity references and final export review. Preserve approved narration, voice recordings and format during visual revisions. Carry existing approvals forward. These production rules supersede older cadence and visual-mix suggestions; the script style guide below remains mandatory for factual writing.
+Before planning, generating or editing a film, read and apply the [filmmaking workflow](skills/clonevoice-videosly-wikipedia-documentary-videos/references/filmmaking-workflow.md) in full. Use purposeful scene coverage, mixed documentary material, scene-driven shot timing (VideoExpress clips up to 10 seconds), continuity references and final export review. Preserve approved narration, voice recordings and format during visual revisions. Carry existing approvals forward. These production rules supersede older cadence and visual-mix suggestions; the script style guide below remains mandatory for factual writing.
 
 For a production request, follow [PLAYBOOK.md](PLAYBOOK.md) or the packaged [skill](skills/clonevoice-videosly-wikipedia-documentary-videos/SKILL.md) and its references. A request to review or edit these files is a documentation task: keep the work in the files and create no project.
 
