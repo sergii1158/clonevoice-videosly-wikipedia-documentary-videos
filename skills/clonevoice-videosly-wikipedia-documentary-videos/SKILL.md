@@ -62,3 +62,10 @@ Everything for one video lives in `output/<slug>/` in the working folder. `outpu
 - Wikimedia etiquette: a generic descriptive User-Agent with no personal email, at most 1 request per second.
 - Voice: ask for ownership or written permission before cloning anyone's voice. Reuse an existing completed clone of the same speaker. Avoid `/purchases` in CloneVoice.
 - Keep `plan.json` current after every step so a new chat can resume from it.
+
+
+## Mandatory script style guide
+
+Before researching or writing any narration in Stage 3, read and apply [SCRIPT_STYLE_GUIDE_EN.md](../../SCRIPT_STYLE_GUIDE_EN.md) in full. If only this skill folder is installed, read the [guide in this repository](https://github.com/sergii1158/clonevoice-videosly-wikipedia-documentary-videos/blob/main/SCRIPT_STYLE_GUIDE_EN.md). Apply it automatically to every script and revision.
+
+For scripts about real events, verify dates, names and outcomes against at least two reliable sources; this supersedes the one-source minimum in Stage 3. Follow the guide for the cold open, present-tense narration, character viewpoints, episode hooks, climax and epilogue. Adapt the number and length of episodes to the user-approved runtime and word budget; do not expand a short video into a long documentary. Never present invented thoughts or dialogue as authentic quotations. Include a dramatization note, sources, a title of up to 70 characters, a separate meta description of up to 160 characters, and 10–15 tags. Keep these supporting blocks outside the spoken narration and check the guide’s pre-publishing checklist before delivering the script.
